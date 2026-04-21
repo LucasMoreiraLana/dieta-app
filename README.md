@@ -1,11 +1,29 @@
-# Sample Snack app
+# Diet Control - React Native
 
-Open the `App.js` file to start writing some code. You can preview the changes directly on your phone or tablet by scanning the **QR code** or use the iOS or Android emulators. When you're done, click **Save** and share the link!
+Este é um projeto de controle de dieta desenvolvido com React Native, Expo e AsyncStorage.
 
-When you're ready to see everything that Expo provides (or if you want to use your own editor) you can **Download** your project and use it with [expo cli](https://docs.expo.dev/get-started/installation/#expo-cli)).
+## Como usar no Expo Snack
 
-All projects created in Snack are publicly available, so you can easily share the link to this project via link, or embed it on a web page with the `<>` button.
+1. Acesse [snack.expo.dev](https://snack.expo.dev).
+2. No painel à esquerda, crie a estrutura de pastas conforme abaixo e copie o conteúdo dos arquivos:
+   - `App.js`
+   - `package.json`
+   - `expo-status-bar`
+   - `src/theme/index.js`
+   - `src/storage/meals.js`
+   - `src/components/Button.js`
+   - `src/screens/Home.js`
+   - `src/screens/Statistics.js`
+   - `src/screens/NewMeal.js`
+   - `src/screens/MealDetails.js`
+   - `src/screens/Feedback.js`
 
-If you're having problems, you can tweet to us [@expo](https://twitter.com/expo) or ask in our [forums](https://forums.expo.dev/c/expo-dev-tools/61) or [Discord](https://chat.expo.dev/).
+3. O Snack instalará automaticamente as dependências listadas no `package.json`.
 
-Snack is Open Source. You can find the code on the [GitHub repo](https://github.com/expo/snack).
+## Funcionalidades
+
+- **CRUD Completo**: Cadastre, visualize, edite e exclua refeições.
+- **Estatísticas**: Veja a porcentagem de pratos dentro e fora da dieta, além da melhor sequência.
+- **Persistência**: Dados salvos localmente via AsyncStorage.
+- **Feedback**: Tela de incentivo após cadastrar uma refeição.
+- **Navegação**: Fluxo completo entre telas com Native Stack.
